@@ -18,6 +18,7 @@ En pruebas. La descarga actual sigue siendo la 1.0. Incluye todo lo de la 1.1, q
 - Lo más usado sale primero. Sustituye al icono de búsqueda de Windows en la barra.
 
 **Estilo propio**
+- Explorador de archivos translúcido (mod de Windhawk), a juego con el menú Inicio.
 - Cursores de KairoOS (17, con los de carga animados), en varios tamaños para cualquier escala de pantalla.
 - Sonidos de KairoOS para el inicio de sesión, errores, avisos, información, papelera, notificaciones, dispositivos y UAC.
 - Imagen de cuenta con Kairós para las cuentas sin foto propia.

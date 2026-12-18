@@ -45,6 +45,7 @@ La 1.1 no llegó a publicarse por separado: todo lo que traía viene ahora dentr
 - **Drivers sin buscarlos:** durante la instalación KairoOS baja de Windows Update los drivers que faltan (gráfica, chipset, red, Wi-Fi, sonido, Bluetooth...) y te dice si algún dispositivo sigue con problemas. Con el botón **Drivers** de KairoOS Center lo repites cuando quieras.
 - **Más juegos funcionando a la primera:** se suman **.NET 10**, **XNA Framework 4.0** (juegos indie) y **.NET Framework 3.5** (juegos y launchers antiguos) a Visual C++, DirectX y .NET 8.
 - **Kairo Buscar:** pulsa **Alt + Espacio** desde cualquier sitio y busca apps, juegos, ajustes y acciones mientras escribes. Lo que más usas sale primero. Sustituye a la búsqueda de Windows.
+- **Explorador de archivos translúcido**, a juego con el menú Inicio de Kairós.
 - **Cursores propios** de KairoOS, oscuros con borde morado-cian, nítidos a cualquier escala.
 - **Sonidos de KairoOS para todo:** inicio de sesión, errores, avisos, papelera, notificaciones y dispositivos.
 - **Imagen de cuenta con Kairós** para las cuentas sin foto propia.
