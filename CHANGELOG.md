@@ -1,8 +1,38 @@
 # Novedades de KairoOS
 
-## 1.1 — próximamente
+## 1.2 — próximamente
 
-En pruebas. La descarga actual sigue siendo la 1.0.
+En pruebas. La descarga actual sigue siendo la 1.0. Incluye todo lo de la 1.1, que no se publicó por separado.
+
+**Drivers**
+- Durante la instalación se bajan de Windows Update los drivers que faltan o tienen versión nueva: gráfica, chipset, red, Wi-Fi, sonido, Bluetooth...
+- Aviso de los dispositivos que siguen con problemas (sin driver, no arrancan, driver dañado) y de la gráfica sin driver.
+- El firmware (BIOS) no se toca: eso se hace desde la web del fabricante.
+- Botón **Drivers** en KairoOS Center para repetirlo cuando quieras. El diagnóstico del hardware también avisa de los dispositivos con problemas.
+
+**Juegos**
+- Nuevas librerías: .NET 10 Desktop Runtime, XNA Framework 4.0 y .NET Framework 3.5.
+
+**Kairo Buscar**
+- Alt + Espacio desde cualquier sitio: apps, juegos, ajustes y acciones (bloquear, reiniciar, apagar) mientras escribes.
+- Lo más usado sale primero. Sustituye al icono de búsqueda de Windows en la barra.
+
+**Estilo propio**
+- Cursores de KairoOS (17, con los de carga animados), en varios tamaños para cualquier escala de pantalla.
+- Sonidos de KairoOS para el inicio de sesión, errores, avisos, información, papelera, notificaciones, dispositivos y UAC.
+- Imagen de cuenta con Kairós para las cuentas sin foto propia.
+- Configuración de Windows sin las páginas de anuncios (Inicio, Insider, Vincular teléfono, Familia, copia de OneDrive, Uso del dispositivo).
+
+**Modo consola**
+- Kairo Home se abre nada más iniciar sesión, antes que los programas de inicio, y tapa el escritorio mientras Windows termina de entrar.
+
+**Correcciones**
+- El punto de restauración se crea siempre, también al reaplicar KairoOS (antes Windows lo saltaba si había otro de las últimas 24 horas).
+- La copia de KairoOS en Program Files incluye todas las apps, para reaplicar y actualizar sin fallos.
+
+## 1.1 — no publicada por separado
+
+Todo esto llega con la 1.2.
 
 **Kairo Home**
 - Pantalla de juegos a pantalla completa: Steam, Epic Games y los juegos que añadas, con sus portadas.

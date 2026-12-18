@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://mega.nz/file/wU8ThYAR#Z-4bU1jSiKvKsmQ3q6IeXDBDnu5qX36VfoAp4MXq8Sk"><img alt="Descargar KairoOS" src="https://img.shields.io/badge/Descargar-KairoOS%201.0%20(ISO)-8b5cf6?style=for-the-badge"></a>
-  <img alt="Próximamente 1.1" src="https://img.shields.io/badge/Pr%C3%B3ximamente-1.1-22d3ee?style=for-the-badge">
+  <img alt="Próximamente 1.2" src="https://img.shields.io/badge/Pr%C3%B3ximamente-1.2-22d3ee?style=for-the-badge">
   <img alt="Idiomas" src="https://img.shields.io/badge/Idiomas-Espa%C3%B1ol%20%C2%B7%20English-ec4899?style=for-the-badge">
 </p>
 
@@ -34,9 +34,24 @@ Sin pantallas de configuración de Windows, sin cuenta de Microsoft obligatoria 
 
 ---
 
-## Próximamente: KairoOS 1.1
+## Próximamente: KairoOS 1.2
 
-La próxima versión convierte KairoOS en algo más que un Windows bien ajustado: **todo lo que tocas para jugar es de KairoOS**.
+La próxima versión convierte KairoOS en algo más que un Windows bien ajustado: **todo lo que tocas para jugar es de KairoOS, y casi nada recuerda a Windows**.
+
+La 1.1 no llegó a publicarse por separado: todo lo que traía viene ahora dentro de la 1.2, junto con estas novedades.
+
+### Nuevo en la 1.2
+
+- **Drivers sin buscarlos:** durante la instalación KairoOS baja de Windows Update los drivers que faltan (gráfica, chipset, red, Wi-Fi, sonido, Bluetooth...) y te dice si algún dispositivo sigue con problemas. Con el botón **Drivers** de KairoOS Center lo repites cuando quieras.
+- **Más juegos funcionando a la primera:** se suman **.NET 10**, **XNA Framework 4.0** (juegos indie) y **.NET Framework 3.5** (juegos y launchers antiguos) a Visual C++, DirectX y .NET 8.
+- **Kairo Buscar:** pulsa **Alt + Espacio** desde cualquier sitio y busca apps, juegos, ajustes y acciones mientras escribes. Lo que más usas sale primero. Sustituye a la búsqueda de Windows.
+- **Cursores propios** de KairoOS, oscuros con borde morado-cian, nítidos a cualquier escala.
+- **Sonidos de KairoOS para todo:** inicio de sesión, errores, avisos, papelera, notificaciones y dispositivos.
+- **Imagen de cuenta con Kairós** para las cuentas sin foto propia.
+- **Configuración de Windows más limpia:** fuera las páginas de anuncios y las que no pintan nada en un PC para jugar. Seguridad, privacidad, red y Windows Update siguen ahí.
+- **Modo consola de verdad:** al encender, Kairo Home sale nada más iniciar sesión, sin que se vea el escritorio por detrás.
+
+### Lo que ya estaba preparado para la 1.1
 
 - **Kairo Home:** tus juegos de Steam, Epic Games y los que añadas, con sus portadas, a pantalla completa y estilo consola. Se maneja con **mando**, teclado o ratón, y apenas gasta recursos: no lee el mando mientras juegas y solo se redibuja cuando algo cambia.
 - **Modo consola:** si quieres, el PC arranca directamente en Kairo Home.
@@ -105,7 +120,7 @@ En el primer inicio, KairoOS aplica 8 pasos (9 si eliges un idioma distinto al d
 | **Rendimiento** | Plan de energía Gaming o modo "Mejor rendimiento", prioridad de los juegos (MMCSS), ajustes de red para menos latencia y servicios innecesarios en manual. |
 | **Seguridad** | **Comprueba y refuerza** Microsoft Defender, el firewall, el control de cuentas (UAC) y Windows Update. Desactiva SMBv1 y la ejecución automática de USB. No quita nada de seguridad. |
 | **Marca** | Fondo animado RGB, pantalla de bloqueo, colores e información del sistema de KairoOS. |
-| **Juegos** | Steam, Epic Games y Discord, más las librerías que piden los juegos: Visual C++ 2008-2022, DirectX 9-11 y .NET 8. |
+| **Juegos** | Steam, Epic Games y Discord, más las librerías que piden los juegos: Visual C++ 2008-2022, DirectX 9-11 y .NET 8. *En la 1.2, además: drivers de Windows Update, .NET 10, XNA 4.0 y .NET Framework 3.5.* |
 | **Inicio gaming** | Menú Inicio ordenado, accesos a Ninite y WinUtil, y los launchers sin arrancar solos con Windows. |
 | **Menú Kairós** | Barra de tareas y menú Inicio con el estilo de KairoOS (mods de Windhawk). |
 | **Logo de arranque** | Logo de KairoOS al encender el equipo (HackBGRT). Funciona con Secure Boot. |
@@ -142,8 +157,10 @@ En el primer inicio, KairoOS aplica 8 pasos (9 si eliges un idioma distinto al d
 | Español e inglés | ✅ | ⚠️ | ✅ |
 | Panel de control propio | ❌ | ❌ | ✅ KairoOS Center |
 | Punto de restauración y registros | ❌ | ❌ | ✅ |
-| Pantalla de juegos a pantalla completa con mando | ❌ | ❌ | 🔜 Kairo Home (1.1) |
-| Tienda de apps sin anuncios | ❌ | ❌ | 🔜 1.1 |
+| Drivers que faltan instalados solos | ⚠️ Poco a poco | ❌ | 🔜 1.2 |
+| Pantalla de juegos a pantalla completa con mando | ❌ | ❌ | 🔜 Kairo Home (1.2) |
+| Tienda de apps sin anuncios | ❌ | ❌ | 🔜 1.2 |
+| Buscador, cursores y sonidos propios | ❌ | ❌ | 🔜 1.2 |
 
 ---
 
@@ -184,6 +201,6 @@ Los programas de terceros que usa KairoOS mantienen sus licencias: lo tienes en 
 - **No Microsoft account required** and **no Windows setup screens.**
 - Available in **English and Spanish.**
 
-**Coming in 1.1:** Kairo Home (your games full screen, controller-ready, with an optional console mode), a welcome app, the KairoOS app store (gaming and everyday apps, no ads), per-game profiles, KairoOS updates from KairoOS Center, and lighter defaults for modest PCs.
+**Coming in 1.2:** Kairo Home (your games full screen, controller-ready, with a console mode that skips the desktop), a welcome app, the KairoOS app store (gaming and everyday apps, no ads), per-game profiles, KairoOS updates from KairoOS Center and lighter defaults for modest PCs. New in 1.2: missing drivers installed from Windows Update, .NET 10, XNA 4.0 and .NET Framework 3.5, Kairo Search (Alt + Space), and KairoOS cursors, sounds and account picture.
 
 Download the **[KairoOS ISO from MEGA](https://mega.nz/file/wU8ThYAR#Z-4bU1jSiKvKsmQ3q6IeXDBDnu5qX36VfoAp4MXq8Sk)**. Write it to a USB drive with Rufus and install. A valid Windows license is required (no activators included). KairoOS is not affiliated with Microsoft.
